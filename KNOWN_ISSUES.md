@@ -1,7 +1,8 @@
 # Known issues / Problemas conhecidos
 
 ## 1. A sphere is drawn in the hand at the end of the throw animation
-**Status:** known, not fixed yet (v0.8.0).
+**Status:** known, not fixed yet (v0.8.0). Tracked in / Acompanhado em:
+[issue #1](https://github.com/DavyMassoneto/PalThrowSummon/issues/1).
 
 **EN:** At the end of the throw animation, while the sphere is still flying, the character pulls a sphere
 into the hand instead of going back to the previous weapon (for example, the sword). The throw itself and
